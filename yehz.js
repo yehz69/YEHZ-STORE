@@ -288,7 +288,7 @@ function comprarPorWhatsApp() {
     }
     contenedorEnvio.classList.remove("error");
     const numeroVendedor = "51919642072";
-    const numeroPedido = "VZ-" + Date.now().toString().slice(-6);
+    const numeroPedido = "YS-" + Date.now().toString().slice(-6);
     let mensaje = "";
     let total = 0;
     const productosAgrupados = {};
